@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tactical Ballistics — балістичний калькулятор для стрільби на дистанцію (офлайн)</title>
+<meta name="description" content="Повноцінний калькулятор для стрільби на дистанцію, що працює на 100% офлайн. Без акаунта, без стеження, без підписки. Рушій RK4, G1/G7, власні Cd(Mach), сітки, DOPE.">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="alternate" hreflang="uk" href="index.html">
+<style>
+  :root { --accent: #FF6B35; --bg: #0E1418; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: #e8eaed;
+    font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.site { border-bottom: 1px solid #1d262d; padding: 16px 0;
+    position: sticky; top: 0; background: rgba(14,20,24,.92); backdrop-filter: blur(6px); }
+  header.site .wrap { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  header.site .brand { font-weight: 700; color: #fff; letter-spacing: .2px; }
+  header.site nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; align-items: center; }
+  header.site nav a.active { color: #fff; }
+  .lang { border-left: 1px solid #243038; padding-left: 14px; display: flex; gap: 10px; }
+  .lang a { font-size: 13px; color: #8b97a1; }
+  .lang a.active { color: #fff; font-weight: 600; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  .hero { padding: 64px 0 40px; text-align: center; }
+  .hero h1 { font-size: 40px; color: #fff; margin: 0 0 12px; letter-spacing: .3px; }
+  .hero p.tag { font-size: 19px; color: #c7d0d7; margin: 0 auto 8px; max-width: 640px; }
+  .hero p.pitch { color: #97a2ab; max-width: 640px; margin: 12px auto 28px; }
+  .cta { display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 600; }
+  .btn.primary { background: var(--accent); color: #1a0f08; }
+  .btn.primary[aria-disabled="true"] { opacity: .55; cursor: default; }
+  .btn.ghost { border: 1px solid #2a3640; color: #e8eaed; }
+  .badge { display: inline-block; margin-top: 10px; font-size: 12px; color: #8b97a1;
+    border: 1px solid #243038; border-radius: 999px; padding: 4px 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px; padding: 8px 0 40px; }
+  .card { border: 1px solid #1d262d; border-radius: 12px; padding: 18px; background: #11181d; }
+  .card h3 { margin: 0 0 6px; color: #fff; font-size: 16px; }
+  .card p { margin: 0; color: #97a2ab; font-size: 14px; }
+  .note { border-left: 3px solid var(--accent); padding: 10px 16px; color: #b9c2c9;
+    background: #11181d; border-radius: 0 8px 8px 0; margin: 8px 0 48px; font-size: 14px; }
+  footer.site { border-top: 1px solid #1d262d; padding: 24px 0; font-size: 13px; color: #8b97a1; }
+  footer.site a { color: #b9c2c9; }
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <span class="brand">Tactical Ballistics</span>
+  <nav>
+    <a href="index.html" class="active">Головна</a>
+    <a href="privacy.html">Конфіденційність</a>
+    <a href="eula.html">Ліцензія</a>
+    <span class="lang">
+      <a href="../index.html">EN</a>
+      <a href="index.html" class="active">УКР</a>
+    </span>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Tactical Ballistics</h1>
+  <p class="tag">Повноцінний калькулятор для стрільби на дистанцію, що працює на 100% офлайн.</p>
+  <p class="pitch">Без акаунта, без реєстрації, без стеження, без підписки — кожне рішення
+    обчислюється на вашому пристрої й нікуди не йде. В основі — справжній рушій RK4 з
+    канонічним опором G1/G7 і власними кривими Cd(Mach), а не таблиця.</p>
+  <div class="cta">
+    <a class="btn primary" aria-disabled="true">Незабаром у Google Play</a>
+    <a class="btn ghost" href="privacy.html">Конфіденційність</a>
+    <a class="btn ghost" href="eula.html">Умови</a>
+  </div>
+  <div><span class="badge">Android · безкоштовно з необов'язковим разовим розблокуванням Pro</span></div>
+</div></section>
+
+<div class="wrap">
+  <div class="grid">
+    <div class="card"><h3>Серйозний рушій</h3><p>Траєкторія RK4 з канонічним G1/G7, власні
+      Cd(Mach), деривація, Коріоліс, aero jump, поправки на температуру пороху й довжину ствола, завал.</p></div>
+    <div class="card"><h3>Справді офлайн</h3><p>Працює в режимі польоту. Без акаунта, без
+      аналітичних SDK, без реклами — ваше спорядження лишається приватним.</p></div>
+    <div class="card"><h3>Повний набір</h3><p>Таблиця і графік траєкторії, range card PDF, HUD,
+      multi-BC, конвертери, помічник з вітру, 40+ сіток, калібратор, стадіометр.</p></div>
+    <div class="card"><h3>Pro, одноразово</h3><p>Одна необов'язкова покупка — ніколи не
+      підписка — додає рецепти споряджання, карти Geo-Shot, DOPE-фітер і тру́їнг.</p></div>
+  </div>
+
+  <p class="note">Балістичні рішення — лише відправна точка: завжди перевіряйте й калібруйте свій
+    DOPE на стрільбищі з відомою дистанцією. Дотримуйтесь усіх правил безпеки поводження зі
+    зброєю та місцевих законів.</p>
+</div>
+
+<footer class="site"><div class="wrap">
+  © Olexandr Pasichniy · <a href="privacy.html">Політика конфіденційності</a> ·
+  <a href="eula.html">Ліцензія</a> · <a href="mailto:compasalex0@gmail.com">Контакт</a>
+</div></footer>
+</body>
+</html>

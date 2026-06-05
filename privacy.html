@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Tactical Ballistics</title>
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="en" href="privacy.html">
+<link rel="alternate" hreflang="uk" href="uk/privacy.html">
+<style>
+  :root { --accent: #FF6B35; --bg: #0E1418; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: #e8eaed;
+    font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.site { border-bottom: 1px solid #1d262d; padding: 16px 0;
+    position: sticky; top: 0; background: rgba(14,20,24,.92); backdrop-filter: blur(6px); }
+  header.site .wrap { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  header.site .brand { font-weight: 700; color: #fff; letter-spacing: .2px; }
+  header.site nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; align-items: center; }
+  header.site nav a.active { color: #fff; }
+  .lang { border-left: 1px solid #243038; padding-left: 14px; display: flex; gap: 10px; }
+  .lang a { font-size: 13px; color: #8b97a1; }
+  .lang a.active { color: #fff; font-weight: 600; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  main { padding: 36px 0 64px; }
+  h1 { font-size: 28px; color: #fff; margin: 0 0 6px; }
+  h2 { font-size: 20px; color: #fff; margin: 32px 0 10px; }
+  h3 { font-size: 17px; color: #fff; margin: 24px 0 8px; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
+  th, td { border: 1px solid #243038; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #161e24; color: #fff; }
+  code { background: #161e24; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+  pre { background: #161e24; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  blockquote { border-left: 3px solid var(--accent); margin: 16px 0; padding: 4px 16px; color: #b9c2c9; }
+  hr { border: 0; border-top: 1px solid #1d262d; margin: 28px 0; }
+  footer.site { border-top: 1px solid #1d262d; padding: 24px 0; font-size: 13px; color: #8b97a1; }
+  footer.site a { color: #b9c2c9; }
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <span class="brand">Tactical Ballistics</span>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html" class="active">Privacy</a>
+    <a href="eula.html">EULA</a>
+    <span class="lang">
+      <a href="privacy.html" class="active">EN</a>
+      <a href="uk/privacy.html">УКР</a>
+    </span>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<h1>Privacy Policy — Tactical Ballistics</h1>
+<p><strong>Effective date:</strong> 2026-05-10
+<strong>Last updated:</strong> 2026-06-04</p>
+<p>This document describes what data the Tactical Ballistics mobile app
+("the app") accesses, processes, stores, and transmits. It applies to
+every published build of the app on Google Play and the Apple App
+Store.</p>
+<blockquote>
+<p><strong>Short version.</strong> The app is designed to work fully offline. It does
+not collect analytics, does not track you, has no user accounts, and
+stores everything you create — profiles, shots, custom drag curves,
+settings — only on your device. A few optional features send the
+coordinates you point the app at to public services (weather,
+magnetic declination, map tiles) when you actively use them. Nothing
+is sold or shared with advertisers.</p>
+</blockquote>
+<h2>1. Data controller</h2>
+<p>This app is published by <strong>Olexandr Pasichniy</strong> as an individual
+developer.</p>
+<p><strong>Contact for privacy questions:</strong> <code>compasalex0@gmail.com</code></p>
+<h2>2. Data we do not collect</h2>
+<p>The app does <strong>not</strong>:</p>
+<ul>
+<li>create or require user accounts;</li>
+<li>include analytics SDKs (no Firebase Analytics, no Google Analytics,
+  no third-party behavioural tracking, no advertising IDs);</li>
+<li>enable any error/crash reporting <strong>by default</strong> in public production
+  builds. The Sentry SDK is packaged in the app, but it stays asleep —
+  zero network calls — unless you opt in via <em>Settings → Crash
+  reporting</em>. (Beta/test-track builds are the one exception and enable
+  it by default; see §10.) See §10 below for the exact contract;</li>
+<li>collect device identifiers (IDFA / GAID), or fingerprints;</li>
+<li>read your contacts, photos, microphone, camera, or files outside of
+  what you explicitly pick;</li>
+<li>show ads;</li>
+<li>share or sell any data to third parties.</li>
+</ul>
+<h2>3. Data we store on your device only</h2>
+<p>The app keeps the following information <strong>locally on your device</strong>, in
+on-device storage that is private to the app (Android Hive boxes /
+SharedPreferences, the iOS application sandbox). It is not uploaded
+anywhere by the app:</p>
+<ul>
+<li>shooting profiles (rifle, ammunition, scope, optional notes);</li>
+<li>shot history (range, conditions, computed corrections, optional GPS
+  pins captured via the Geo-Shot map);</li>
+<li>custom drag (Cd-vs-Mach) profiles you import or generate;</li>
+<li>preferences (measurement system, locale, default physics flags,
+  per-profile range cap, offline tile cache settings).</li>
+</ul>
+<p>You can clear all of this at any time by deleting the app, or by using
+the in-app delete actions for individual profiles, history records, or
+custom drag curves.</p>
+<h3>3.1 Backups</h3>
+<p>You control your own backups; we never receive them.</p>
+<ul>
+<li><strong>Manual backup (Settings → Backup &amp; restore).</strong> "Create backup"
+  writes a <code>.balbackup.json</code> file containing the on-device data listed
+  above and hands it to your operating system's share sheet. <strong>You</strong>
+  choose where it goes (your cloud drive, a messaging app, local
+  storage). The file is plain JSON and is not encrypted — store it
+  somewhere you trust. "Restore from file" replaces the app's current
+  data with a backup file you select.</li>
+<li><strong>Operating-system Auto Backup (Android).</strong> If you have Android's
+  backup-to-Google enabled in your system settings, Android may copy
+  the app's on-device data to your own Google account, like it does
+  for other apps. This is a function of your device and your Google
+  account, not of a server we operate — we have no access to it. The
+  offline map tile cache is excluded from this backup (it is large and
+  re-downloadable). You can disable Android backup in your system
+  settings.</li>
+</ul>
+<p>In both cases the data goes to storage <strong>you</strong> own and control. We
+operate no backup server and never receive a copy.</p>
+<h2>4. Data that leaves the device — only on opt-in</h2>
+<p>A few features call public network services. They are <strong>off until you
+use them</strong>, and they only ever send the values you have explicitly
+provided to the app:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Service called</th>
+<th>What is sent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Live atmosphere (Atmosphere card)</td>
+<td>Open-Meteo (<code>open-meteo.com</code>)</td>
+<td>The latitude/longitude you typed or pinned</td>
+</tr>
+<tr>
+<td>Geo-Shot weather + elevation</td>
+<td>Open-Meteo (<code>open-meteo.com</code>)</td>
+<td>Shooter and target latitude/longitude</td>
+</tr>
+<tr>
+<td>Magnetic declination correction</td>
+<td>NOAA NCEI (<code>ngdc.noaa.gov</code>)</td>
+<td>Latitude/longitude and the current date</td>
+</tr>
+<tr>
+<td>Map tiles (Geo-Shot map)</td>
+<td>OpenStreetMap and OpenTopoMap tile servers</td>
+<td>The map viewport you scroll to</td>
+</tr>
+<tr>
+<td>Offline tile pre-download</td>
+<td>Same tile servers as above</td>
+<td>The region you select for download</td>
+</tr>
+</tbody>
+</table>
+<p>All of these requests are made directly from your device to the named
+service. The app does not proxy them through any server we operate; we
+do not see, log, or retain those requests. Each upstream service has
+its own privacy policy:</p>
+<ul>
+<li>Open-Meteo: <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></li>
+<li>OpenStreetMap tile usage policy: <a href="https://operations.osmfoundation.org/policies/tiles/">https://operations.osmfoundation.org/policies/tiles/</a></li>
+<li>OpenTopoMap: <a href="https://opentopomap.org/about">https://opentopomap.org/about</a></li>
+<li>NOAA NCEI: <a href="https://www.noaa.gov/protecting-your-privacy">https://www.noaa.gov/protecting-your-privacy</a></li>
+</ul>
+<p>If you do not use these features, no network requests carry your
+coordinates.</p>
+<h2>5. Permissions the app may request</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>When it is requested</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Location (precise / approximate)</td>
+<td>First time you open the Coriolis or Geo-Shot screens</td>
+<td>Latitude/bearing inputs to the ballistic engine; never stored on a remote server</td>
+</tr>
+<tr>
+<td>Accelerometer (motion sensor)</td>
+<td>When you open the inclination tilt picker on the Range card</td>
+<td>Reads gravity vector to estimate the target angle locally</td>
+</tr>
+<tr>
+<td>Storage (file picker)</td>
+<td>When you import/export a <code>.balprofile.json</code> or <code>.balbackup.json</code> file</td>
+<td>You pick the file; no scanning of the wider filesystem</td>
+</tr>
+</tbody>
+</table>
+<p>You can revoke any of these in the operating system settings at any
+time. The app will fall back to manual entry where possible.</p>
+<h2>6. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly
+collect any personal information from them. Because no personal data
+is collected from anyone, no special handling is required.</p>
+<h2>7. Security</h2>
+<p>All data the app stores stays in the operating-system-provided
+per-app sandbox. Profile import/export uses files you choose, encoded
+as plain JSON; the app does not encrypt the export. Treat exported
+<code>.balprofile.json</code> files like any other personal document.</p>
+<h2>8. Changes to this policy</h2>
+<p>If the app starts collecting any data not described here, this policy
+will be updated and the <strong>Last updated</strong> date at the top of the page
+will change in the same release. Material changes will also be called
+out in the release notes.</p>
+<h2>9. Your rights</h2>
+<p>Because the app does not collect personal data outside your device,
+there is no remote dataset to export, correct, or delete. To delete
+everything the app has, uninstall the app or use the in-app actions
+described in §3.</p>
+<p>If you have a privacy question, email <code>compasalex0@gmail.com</code>.</p>
+<h2>10. Optional crash reporting</h2>
+<p>The app ships with the Sentry SDK in the bundle, but it is <strong>off by
+default and inert until you turn it on</strong>. There is no automatic
+initialisation, no silent telemetry, no "anonymous usage statistics"
+flag elsewhere — just the explicit <em>Settings → Crash reporting</em>
+switch.</p>
+<p>When (and only when) you flip that switch on:</p>
+<ul>
+<li><strong>What is sent</strong>: an unhandled exception (the type of crash, the
+  exception message, and the stack trace), the app version, the OS
+  version, the device model, the build mode (debug/release), and the
+  current locale.</li>
+<li><strong>What is NOT sent</strong>: shooting profiles, recipes, history records,
+  notes, coordinates, weather lookups, custom drag curves, any text
+  you have ever typed into a field, any value you have ever computed,
+  the timestamp of when you took the shot, or anything that could be
+  linked back to your identity. The Sentry integration is configured
+  with <code>tracesSampleRate=0</code>, <code>profilesSampleRate=0</code>,
+  <code>enableAutoSessionTracking=false</code>, and <code>maxBreadcrumbs=0</code> — i.e.
+  everything beyond the bare unhandled-exception payload is disabled
+  in code, not just in spirit.</li>
+<li><strong>Where it goes</strong>: Sentry's servers, under the project owned by the
+  developer named in §1. Sentry's own privacy and data-retention
+  policy applies on top:
+  <a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a>.</li>
+<li><strong>How to turn it off</strong>: flip <em>Settings → Crash reporting</em> off and
+  restart the app. The SDK will not initialise on the next launch and
+  will not transmit anything until you turn it back on.</li>
+</ul>
+<p>The toggle is intentionally an <strong>app-restart change</strong>, not a hot
+toggle, so the privacy contract is: whatever Settings shows at boot
+is what the SDK does for the entire session.</p>
+<p><strong>Beta builds.</strong> Builds distributed on a beta/test track (compiled with
+<code>--dart-define=BETA=true</code>) enable this crash reporting <strong>by default</strong>, so
+the limited test audience gives the developer crash visibility without
+each tester hunting for the switch. The <em>what is sent</em> / <em>what is NOT
+sent</em> lists above apply unchanged — only the unhandled-exception payload
+is transmitted, and only when a <code>SENTRY_DSN</code> is compiled in. The Settings
+card shows a note when this is the case. Public production builds are
+unaffected: crash reporting stays <strong>off until you turn it on</strong>.</p>
+<h2>11. Optional catalog contributions</h2>
+<p>The app ships a built-in catalog of rifles, ammunition and scopes, and
+lets you add your own custom entries — which, like everything else,
+stay on your device. If <strong>and only if</strong> you turn on <em>Settings → Improve
+the catalog</em> (off by default), the app will, after you save a custom
+rifle, offer a one-tap <strong>"Suggest to catalog"</strong> action.</p>
+<ul>
+<li><strong>It sends nothing by itself.</strong> The action opens <em>your own</em> email app
+  with a pre-filled message addressed to the developer. Nothing leaves
+  your device until you read the message and press send yourself. The
+  app makes no network call of its own for this feature.</li>
+<li><strong>What is included</strong>: only the rifle's catalog specification — its
+  name and, when set, brand, model and caliber, plus the barrel length
+  and twist rate.</li>
+<li><strong>What is NOT included</strong>: your profiles, shot history, notes,
+  coordinates, the rifle's on-device id, or anything else stored on the
+  device.</li>
+<li><strong>Your email address</strong>: because the message is composed and sent by
+  your own mail app, your email address is visible to the developer, as
+  with any email you send. If you would rather not reveal it, simply do
+  not use this feature — your custom rifle still works fully on-device.</li>
+<li><strong>What happens to it</strong>: the developer reviews submissions and may add
+  them, in a later app update, to the catalog that ships to all users.
+  Treat anything you send as potentially public — do not include
+  details you are not comfortable sharing.</li>
+<li><strong>How to turn it off</strong>: flip <em>Settings → Improve the catalog</em> off and
+  no further prompt appears.</li>
+</ul>
+<h2>12. Purchases (Pro unlock)</h2>
+<p>Some advanced features (reloading recipes, Geo-Shot, DOPE-fitter, truing
+drop and drift) are unlocked by a one-time <strong>Pro</strong> purchase. The full
+ballistic engine, calculator and the other tools remain free.</p>
+<ul>
+<li><strong>Who handles payment</strong>: the purchase is processed entirely by <strong>Google
+  Play Billing</strong>. We never see or receive your card number, billing
+  address, or any payment credentials — Google's
+  <a href="https://payments.google.com/legaldocument?family=0.privacynotice">Payments privacy notice</a>
+  applies to that transaction.</li>
+<li><strong>What the app stores</strong>: only a local on-device flag recording that Pro
+  is unlocked (so paid features work offline). This flag lives in the same
+  private app storage as your other settings and is never uploaded by the
+  app. There is no account and no server that tracks your purchase on our
+  side; the app re-checks your entitlement with Google Play on launch.</li>
+<li><strong>Restoring</strong>: "Restore purchase" on the paywall asks Google Play to
+  re-confirm a purchase tied to your Play account — useful after a
+  reinstall or on a new device.</li>
+</ul>
+<p>We run no payment server, store no transaction history, and do not use
+purchase data for advertising or analytics.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  © Olexandr Pasichniy · <a href="privacy.html">Privacy</a> · <a href="eula.html">EULA</a> ·
+  <a href="mailto:compasalex0@gmail.com">Contact</a>
+</div></footer>
+</body>
+</html>

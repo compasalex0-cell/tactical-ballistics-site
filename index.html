@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tactical Ballistics — offline long-range ballistic solver</title>
+<meta name="description" content="A complete long-range shooting solver that runs 100% offline. No account, no tracking, no subscription. RK4 engine, G1/G7, custom Cd(Mach), reticles, DOPE.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Tactical Ballistics">
+<meta property="og:description" content="Offline long-range ballistic solver — drop, wind, DOPE, reticles. No account, no ads.">
+<meta property="og:type" content="website">
+<style>
+  :root { --accent: #FF6B35; --bg: #0E1418; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: #e8eaed;
+    font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.site { border-bottom: 1px solid #1d262d; padding: 16px 0;
+    position: sticky; top: 0; background: rgba(14,20,24,.92); backdrop-filter: blur(6px); }
+  header.site .wrap { display: flex; align-items: center; gap: 14px; }
+  header.site .brand { font-weight: 700; color: #fff; letter-spacing: .2px; }
+  header.site nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; align-items: center; }
+  header.site nav a.active { color: #fff; }
+  .lang { border-left: 1px solid #243038; padding-left: 14px; display: flex; gap: 10px; }
+  .lang a { font-size: 13px; color: #8b97a1; }
+  .lang a.active { color: #fff; font-weight: 600; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  .hero { padding: 64px 0 40px; text-align: center; }
+  .hero h1 { font-size: 40px; color: #fff; margin: 0 0 12px; letter-spacing: .3px; }
+  .hero p.tag { font-size: 19px; color: #c7d0d7; margin: 0 auto 8px; max-width: 620px; }
+  .hero p.pitch { color: #97a2ab; max-width: 620px; margin: 12px auto 28px; }
+  .cta { display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 600; }
+  .btn.primary { background: var(--accent); color: #1a0f08; }
+  .btn.primary[aria-disabled="true"] { opacity: .55; cursor: default; }
+  .btn.ghost { border: 1px solid #2a3640; color: #e8eaed; }
+  .badge { display: inline-block; margin-top: 10px; font-size: 12px; color: #8b97a1;
+    border: 1px solid #243038; border-radius: 999px; padding: 4px 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px; padding: 8px 0 40px; }
+  .card { border: 1px solid #1d262d; border-radius: 12px; padding: 18px; background: #11181d; }
+  .card h3 { margin: 0 0 6px; color: #fff; font-size: 16px; }
+  .card p { margin: 0; color: #97a2ab; font-size: 14px; }
+  .note { border-left: 3px solid var(--accent); padding: 10px 16px; color: #b9c2c9;
+    background: #11181d; border-radius: 0 8px 8px 0; margin: 8px 0 48px; font-size: 14px; }
+  footer.site { border-top: 1px solid #1d262d; padding: 24px 0; font-size: 13px; color: #8b97a1; }
+  footer.site a { color: #b9c2c9; }
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <span class="brand">Tactical Ballistics</span>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="eula.html">EULA</a>
+    <span class="lang">
+      <a href="index.html" class="active">EN</a>
+      <a href="uk/index.html">УКР</a>
+    </span>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Tactical Ballistics</h1>
+  <p class="tag">A complete long-range shooting solver that runs 100% offline.</p>
+  <p class="pitch">No account, no sign-up, no tracking, no subscription — every solution is
+    computed on your device and nothing leaves it. Built on a real RK4 trajectory engine with
+    canonical G1/G7 drag and custom Cd(Mach) curves, not a lookup table.</p>
+  <div class="cta">
+    <a class="btn primary" aria-disabled="true">Coming soon to Google Play</a>
+    <a class="btn ghost" href="privacy.html">Privacy</a>
+    <a class="btn ghost" href="eula.html">Terms</a>
+  </div>
+  <div><span class="badge">Android · free with an optional one-time Pro unlock</span></div>
+</div></section>
+
+<div class="wrap">
+  <div class="grid">
+    <div class="card"><h3>Serious engine</h3><p>RK4 trajectory with canonical G1/G7, custom
+      Cd(Mach), spin drift, Coriolis, aero jump, powder-temp & barrel-length correction, cant.</p></div>
+    <div class="card"><h3>Truly offline</h3><p>Works in airplane mode. No account, no analytics
+      SDKs, no ads — your loadout stays private.</p></div>
+    <div class="card"><h3>Full toolkit</h3><p>Trajectory table & chart, range card PDF, HUD,
+      multi-BC, converters, wind helper, 40+ reticles, calibrator, stadia.</p></div>
+    <div class="card"><h3>Pro, once</h3><p>A single optional purchase — never a subscription —
+      adds reloading recipes, Geo-Shot maps, the DOPE fitter and truing.</p></div>
+  </div>
+
+  <p class="note">Ballistic solutions are a starting point — always confirm and true your DOPE on a
+    known-distance range. Follow all firearm-safety rules and your local laws.</p>
+</div>
+
+<footer class="site"><div class="wrap">
+  © Olexandr Pasichniy · <a href="privacy.html">Privacy Policy</a> · <a href="eula.html">EULA</a> ·
+  <a href="mailto:compasalex0@gmail.com">Contact</a>
+</div></footer>
+</body>
+</html>
