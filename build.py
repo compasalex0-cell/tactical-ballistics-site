@@ -95,7 +95,7 @@ TEMPLATE = """<!DOCTYPE html>
 </div></main>
 <footer class="site"><div class="wrap">
   © Olexandr Pasichniy · <a href="{p}privacy.html">{nav_privacy}</a> · <a href="{p}eula.html">{nav_eula}</a> ·
-  <a href="mailto:compasalex0@gmail.com">{contact}</a>
+  <a href="mailto:support@tacticalballistics.app">{contact}</a>
 </div></footer>
 </body>
 </html>
