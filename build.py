@@ -24,13 +24,13 @@ BG = "#0E1418"
 LANGS = {
     "en": {
         "out": ".", "prefix": "", "label": "EN",
-        "nav": {"home": "Home", "privacy": "Privacy", "eula": "EULA"},
+        "nav": {"home": "Home", "about": "About", "privacy": "Privacy", "eula": "EULA"},
         "contact": "Contact",
         "src": {"privacy": "privacy_policy.md", "eula": "eula.md"},
     },
     "uk": {
         "out": "uk", "prefix": "../", "label": "УКР",
-        "nav": {"home": "Головна", "privacy": "Конфіденційність", "eula": "Ліцензія"},
+        "nav": {"home": "Головна", "about": "Про проєкт", "privacy": "Конфіденційність", "eula": "Ліцензія"},
         "contact": "Контакт",
         "src": {"privacy": "privacy_policy_uk.md", "eula": "eula_uk.md"},
     },
@@ -56,7 +56,7 @@ TEMPLATE = """<!DOCTYPE html>
     position: sticky; top: 0; background: rgba(14,20,24,.92); backdrop-filter: blur(6px); }}
   header.site .wrap {{ display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }}
   header.site .brand {{ font-weight: 700; color: #fff; letter-spacing: .2px; }}
-  header.site nav {{ margin-left: auto; display: flex; gap: 18px; font-size: 14px; align-items: center; }}
+  header.site nav {{ margin-left: auto; display: flex; flex-wrap: wrap; gap: 18px; row-gap: 8px; font-size: 14px; align-items: center; }}
   header.site nav a.active {{ color: #fff; }}
   .lang {{ border-left: 1px solid #243038; padding-left: 14px; display: flex; gap: 10px; }}
   .lang a {{ font-size: 13px; color: #8b97a1; }}
@@ -81,9 +81,10 @@ TEMPLATE = """<!DOCTYPE html>
 <header class="site"><div class="wrap">
   <span class="brand">Tactical Ballistics</span>
   <nav>
-    <a href="{p}index.html"{home_active}>{nav_home}</a>
-    <a href="{p}privacy.html"{privacy_active}>{nav_privacy}</a>
-    <a href="{p}eula.html"{eula_active}>{nav_eula}</a>
+    <a href="index.html"{home_active}>{nav_home}</a>
+    <a href="index.html#about">{nav_about}</a>
+    <a href="privacy.html"{privacy_active}>{nav_privacy}</a>
+    <a href="eula.html"{eula_active}>{nav_eula}</a>
     <span class="lang">
       <a href="{en_href}"{en_active}>EN</a>
       <a href="{uk_href}"{uk_active}>УКР</a>
@@ -94,7 +95,7 @@ TEMPLATE = """<!DOCTYPE html>
 {body}
 </div></main>
 <footer class="site"><div class="wrap">
-  © Olexandr Pasichniy · <a href="{p}privacy.html">{nav_privacy}</a> · <a href="{p}eula.html">{nav_eula}</a> ·
+  © Olexandr Pasichniy · <a href="privacy.html">{nav_privacy}</a> · <a href="eula.html">{nav_eula}</a> ·
   <a href="mailto:support@tacticalballistics.app">{contact}</a>
 </div></footer>
 </body>
@@ -131,7 +132,8 @@ def render(lang, key, out_name):
     html = TEMPLATE.format(
         lang=lang, title=title, body=body, accent=ACCENT, bg=BG,
         p=cfg["prefix"],
-        nav_home=cfg["nav"]["home"], nav_privacy=cfg["nav"]["privacy"],
+        nav_home=cfg["nav"]["home"], nav_about=cfg["nav"]["about"],
+        nav_privacy=cfg["nav"]["privacy"],
         nav_eula=cfg["nav"]["eula"], contact=cfg["contact"],
         home_active="", privacy_active=' class="active"' if key == "privacy" else "",
         eula_active=' class="active"' if key == "eula" else "",
