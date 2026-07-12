@@ -46,6 +46,14 @@
   .card p { margin: 0; color: #97a2ab; font-size: 14px; }
   .note { border-left: 3px solid var(--accent); padding: 10px 16px; color: #b9c2c9;
     background: #11181d; border-radius: 0 8px 8px 0; margin: 8px 0 48px; font-size: 14px; }
+  .sec-title { color: #fff; font-size: 22px; margin: 44px 0 12px; }
+  .about-copy { color: #b9c2c9; max-width: 680px; margin: 0 0 14px; }
+  .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; padding: 14px 0 44px; }
+  @media (min-width: 620px) { .shots { grid-template-columns: repeat(3, 1fr); } }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; display: block; border: 1px solid #1d262d;
+    border-radius: 12px; background: #11181d; }
+  .shots figcaption { margin-top: 8px; font-size: 12.5px; color: #8b97a1; line-height: 1.4; }
   footer.site { border-top: 1px solid #1d262d; padding: 24px 0; font-size: 13px; color: #8b97a1; }
   footer.site a { color: #b9c2c9; }
 </style>
@@ -55,6 +63,7 @@
   <span class="brand">Tactical Ballistics</span>
   <nav>
     <a href="index.html" class="active">Home</a>
+    <a href="#about">About</a>
     <a href="privacy.html">Privacy</a>
     <a href="eula.html">EULA</a>
     <span class="lang">
@@ -88,6 +97,31 @@
       multi-BC, converters, wind helper, 40+ reticles, calibrator, stadia.</p></div>
     <div class="card"><h3>Everything included</h3><p>No subscription, no locked features —
       reloading recipes, Geo-Shot maps, the DOPE fitter and truing, all in from day one.</p></div>
+  </div>
+
+  <h2 class="sec-title" id="about">About the project</h2>
+  <p class="about-copy">Tactical Ballistics is an independent, offline-first long-range
+    shooting solver. At its core is a from-scratch RK4 trajectory engine — canonical G1/G7
+    drag, custom Cd(Mach) curves, spin drift, Coriolis, aero jump, and powder-temperature
+    and barrel-length corrections — <strong>validated against established solvers</strong>
+    (py-ballisticcalc, JBM, Hornady 4DOF).</p>
+  <p class="about-copy">Every solution is computed on your device. No account, no network
+    round-trip for a shot, no analytics SDKs, no ads — the app works fully in airplane mode.
+    The aim is a tool serious enough to trust on the clock and simple enough to use in the field.</p>
+
+  <div class="shots">
+    <figure><img src="img/calc.webp" width="540" height="1200" loading="lazy" alt="Calculator screen">
+      <figcaption>Calculator — profile, range and a live firing solution.</figcaption></figure>
+    <figure><img src="img/result.webp" width="540" height="1200" loading="lazy" alt="Firing solution">
+      <figcaption>Drop, drift, MIL/MOA and turret clicks at a glance.</figcaption></figure>
+    <figure><img src="img/chart.webp" width="540" height="1200" loading="lazy" alt="Trajectory chart">
+      <figcaption>Full trajectory as a table or a drop / wind / velocity chart.</figcaption></figure>
+    <figure><img src="img/reticle.webp" width="540" height="1200" loading="lazy" alt="Reticle visualization">
+      <figcaption>Reticle view with the computed hold marker.</figcaption></figure>
+    <figure><img src="img/rangecard.webp" width="540" height="1200" loading="lazy" alt="Range card">
+      <figcaption>Printable MIL / MOA range card.</figcaption></figure>
+    <figure><img src="img/stadia.webp" width="540" height="1200" loading="lazy" alt="Stadia rangefinder">
+      <figcaption>Stadia rangefinder — range a known-size target through the reticle.</figcaption></figure>
   </div>
 
   <p class="note">Ballistic solutions are a starting point — always confirm and true your DOPE on a

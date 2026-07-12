@@ -43,6 +43,14 @@
   .card p { margin: 0; color: #97a2ab; font-size: 14px; }
   .note { border-left: 3px solid var(--accent); padding: 10px 16px; color: #b9c2c9;
     background: #11181d; border-radius: 0 8px 8px 0; margin: 8px 0 48px; font-size: 14px; }
+  .sec-title { color: #fff; font-size: 22px; margin: 44px 0 12px; }
+  .about-copy { color: #b9c2c9; max-width: 680px; margin: 0 0 14px; }
+  .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; padding: 14px 0 44px; }
+  @media (min-width: 620px) { .shots { grid-template-columns: repeat(3, 1fr); } }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; display: block; border: 1px solid #1d262d;
+    border-radius: 12px; background: #11181d; }
+  .shots figcaption { margin-top: 8px; font-size: 12.5px; color: #8b97a1; line-height: 1.4; }
   footer.site { border-top: 1px solid #1d262d; padding: 24px 0; font-size: 13px; color: #8b97a1; }
   footer.site a { color: #b9c2c9; }
 </style>
@@ -52,6 +60,7 @@
   <span class="brand">Tactical Ballistics</span>
   <nav>
     <a href="index.html" class="active">Головна</a>
+    <a href="#about">Про проєкт</a>
     <a href="privacy.html">Конфіденційність</a>
     <a href="eula.html">Ліцензія</a>
     <span class="lang">
@@ -84,6 +93,32 @@
     <div class="card"><h3>Повний набір</h3><p>Таблиця і графік траєкторії, range card PDF, HUD,
       multi-BC, конвертери, помічник з вітру, 40+ сіток, калібратор, стадіометр.</p></div>
     <div class="card"><h3>Усе включено</h3><p>Без підписки — усе доступно одразу: рецепти споряджання, карти Geo-Shot, DOPE-фітер і тру́їнг.</p></div>
+  </div>
+
+  <h2 class="sec-title" id="about">Про проєкт</h2>
+  <p class="about-copy">Tactical Ballistics — незалежний офлайн-калькулятор для стрільби на
+    далекі дистанції. В основі — власний рушій RK4, написаний з нуля: канонічний опір G1/G7,
+    власні криві Cd(Mach), деривація, Коріоліс, aero jump, поправки на температуру пороху й
+    довжину ствола — <strong>перевірений проти усталених солверів</strong>
+    (py-ballisticcalc, JBM, Hornady 4DOF).</p>
+  <p class="about-copy">Кожне рішення обчислюється на вашому пристрої. Без акаунта, без
+    мережевих запитів заради пострілу, без аналітичних SDK і реклами — застосунок повністю
+    працює в режимі польоту. Мета — інструмент, достатньо серйозний, щоб довіряти йому на
+    секундомірі, і достатньо простий, щоб користуватися в полі.</p>
+
+  <div class="shots">
+    <figure><img src="../img/calc.webp" width="540" height="1200" loading="lazy" alt="Калькулятор">
+      <figcaption>Калькулятор — профіль, дистанція і рішення в реальному часі.</figcaption></figure>
+    <figure><img src="../img/result.webp" width="540" height="1200" loading="lazy" alt="Рішення">
+      <figcaption>Зниження, знесення, MIL/MOA та кліки — одразу.</figcaption></figure>
+    <figure><img src="../img/chart.webp" width="540" height="1200" loading="lazy" alt="Графік траєкторії">
+      <figcaption>Повна траєкторія — таблицею або графіком.</figcaption></figure>
+    <figure><img src="../img/reticle.webp" width="540" height="1200" loading="lazy" alt="Візуалізація сітки">
+      <figcaption>Сітка з обчисленою точкою прицілювання.</figcaption></figure>
+    <figure><img src="../img/rangecard.webp" width="540" height="1200" loading="lazy" alt="Range card">
+      <figcaption>Range card MIL / MOA для друку.</figcaption></figure>
+    <figure><img src="../img/stadia.webp" width="540" height="1200" loading="lazy" alt="Стадіометр">
+      <figcaption>Стадіометр — дистанція за ціллю відомого розміру через сітку.</figcaption></figure>
   </div>
 
   <p class="note">Балістичні рішення — лише відправна точка: завжди перевіряйте й калібруйте свій
